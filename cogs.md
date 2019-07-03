@@ -1,0 +1,2 @@
+Please see the sidebar to the right for documentation on Niftybot cogs.  
+You can click [here](https://discordpy.readthedocs.io/en/latest/ext/commands/cogs.html) to read the official cog documentation from discord.py
