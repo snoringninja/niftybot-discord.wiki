@@ -12,5 +12,5 @@ The provided documentation is intended to be as in depth as possible, detailing 
 At this time, this documentation is far from complete, and the documentation is not an ongoing, active endeavor; however, it will get done in time.  Most code should be documented to some extent if you have questions on how something works.
 
 ## Links
-* [Server Configuration Example](config/server-config-example)
+* [Server Configuration Example](server-config-example)
 * [cogs](cogs)
